@@ -1,4 +1,4 @@
-const VERSION='alan-quest-shell-v4';
+const VERSION='alan-quest-shell-v5';
 const BASE=new URL('./',self.location.href);
 const INDEX=new URL('index.html',BASE).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(VERSION).then(c=>c.addAll([INDEX,new URL('manifest.webmanifest',BASE).href,new URL('icon.png',BASE).href])).then(()=>self.skipWaiting())));
